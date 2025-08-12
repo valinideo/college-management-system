@@ -1,0 +1,14 @@
+# Ignore compiled object files
+*.o
+*.obj
+
+# Ignore compiled executable files
+*.exe
+*.out
+
+# Ignore debug folders (Mac/Unix systems)
+*.dSYM/
+
+# Ignore temporary or log files
+*.tmp
+*.log
